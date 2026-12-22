@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 clap = { version = "4", features = ["derive"] }
-sysinfo = "0.39"
+sysinfo = "0.40"
 whoami = "2.1.0"
 
 [dev-dependencies]
